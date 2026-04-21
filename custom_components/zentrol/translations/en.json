@@ -2,25 +2,34 @@
   "config": {
     "step": {
       "user": {
-        "title": "Zentrol — Select Device Type",
-        "description": "Choose the type of device you want to control.",
+        "title": "Zentrol — Setup",
+        "description": "How would you like to add your device?",
         "data": {
-          "device_type": "Device Type"
+          "setup_mode": "Setup Method"
         }
       },
-      "details": {
-        "title": "Zentrol — Device Details",
-        "description": "Enter the details for your {device_type} device. Provide either an existing Home Assistant entity ID or a network host address.",
+      "pick_entity": {
+        "title": "Zentrol — Select Your Device",
+        "description": "Choose the device you want to control. Zentrol will auto-detect its type and capabilities.",
         "data": {
-          "device_name": "Device Name",
-          "entity_id": "Existing HA Entity ID (e.g., media_player.fire_tv)",
-          "host": "Host / IP Address",
+          "entity_id": "Select your device",
+          "device_name": "Display name (leave blank to use device name)"
+        }
+      },
+      "manual": {
+        "title": "Zentrol — Manual Setup",
+        "description": "Enter the network details for your device.",
+        "data": {
+          "device_type": "Device Type",
+          "device_name": "Display name (optional)",
+          "host": "Device IP address",
           "port": "Port"
         }
       }
     },
     "error": {
-      "no_host_or_entity": "Please provide either an entity ID or host address.",
+      "entity_not_found": "The selected entity was not found in Home Assistant.",
+      "host_required": "Please enter the device IP address.",
       "cannot_connect": "Unable to connect to the device.",
       "unknown": "An unexpected error occurred."
     },
@@ -31,15 +40,18 @@
   "options": {
     "step": {
       "init": {
-        "title": "Zentrol — Options",
-        "description": "Reconfigure your Zentrol device settings.",
+        "title": "Zentrol — Reconfigure",
+        "description": "Update your Zentrol device settings.",
         "data": {
-          "device_name": "Device Name",
-          "entity_id": "HA Entity ID",
-          "host": "Host / IP Address",
+          "entity_id": "Select your device",
+          "device_name": "Display name",
+          "host": "Device IP address",
           "port": "Port"
         }
       }
+    },
+    "error": {
+      "entity_not_found": "The selected entity was not found in Home Assistant."
     }
   },
   "services": {

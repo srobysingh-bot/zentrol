@@ -15,6 +15,12 @@ CONF_DEVICE_NAME = "device_name"
 CONF_HOST = "host"
 CONF_PORT = "port"
 CONF_ENTITY_ID = "entity_id"
+CONF_SETUP_MODE = "setup_mode"
+CONF_CAPABILITIES = "capabilities"
+
+# Setup modes
+SETUP_MODE_EXISTING = "existing"
+SETUP_MODE_MANUAL = "manual"
 
 # Default values
 DEFAULT_PORT = 5555
