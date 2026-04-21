@@ -1,0 +1,13 @@
+{
+  "domain": "zentrol",
+  "name": "Zentrol",
+  "codeowners": ["@srobysingh-bot"],
+  "config_flow": true,
+  "dependencies": ["frontend"],
+  "documentation": "https://github.com/srobysingh-bot/zentrol",
+  "integration_type": "device",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/srobysingh-bot/zentrol/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}

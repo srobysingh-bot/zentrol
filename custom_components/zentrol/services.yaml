@@ -1,0 +1,62 @@
+send_command:
+  name: Send Command
+  description: Send a universal command to a Zentrol device.
+  fields:
+    entity_id:
+      name: Entity
+      description: The Zentrol remote entity.
+      required: true
+      selector:
+        entity:
+          integration: zentrol
+          domain: remote
+    command:
+      name: Command
+      description: The command to send (e.g., power, volume_up, home, back, play, netflix).
+      required: true
+      selector:
+        text:
+
+launch_app:
+  name: Launch App
+  description: Launch an application on a Zentrol device.
+  fields:
+    entity_id:
+      name: Entity
+      description: The Zentrol remote entity.
+      required: true
+      selector:
+        entity:
+          integration: zentrol
+          domain: remote
+    app_id:
+      name: Application ID
+      description: The application identifier or package name to launch.
+      required: true
+      selector:
+        text:
+
+custom_action:
+  name: Custom Action
+  description: Execute a custom action on a Zentrol device.
+  fields:
+    entity_id:
+      name: Entity
+      description: The Zentrol remote entity.
+      required: true
+      selector:
+        entity:
+          integration: zentrol
+          domain: remote
+    action:
+      name: Action
+      description: The action to execute.
+      required: true
+      selector:
+        text:
+    action_data:
+      name: Action Data
+      description: Optional additional data for the action.
+      required: false
+      selector:
+        object:

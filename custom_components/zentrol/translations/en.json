@@ -1,0 +1,93 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Zentrol — Select Device Type",
+        "description": "Choose the type of device you want to control.",
+        "data": {
+          "device_type": "Device Type"
+        }
+      },
+      "details": {
+        "title": "Zentrol — Device Details",
+        "description": "Enter the details for your {device_type} device. Provide either an existing Home Assistant entity ID or a network host address.",
+        "data": {
+          "device_name": "Device Name",
+          "entity_id": "Existing HA Entity ID (e.g., media_player.fire_tv)",
+          "host": "Host / IP Address",
+          "port": "Port"
+        }
+      }
+    },
+    "error": {
+      "no_host_or_entity": "Please provide either an entity ID or host address.",
+      "cannot_connect": "Unable to connect to the device.",
+      "unknown": "An unexpected error occurred."
+    },
+    "abort": {
+      "already_configured": "This device is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Zentrol — Options",
+        "description": "Reconfigure your Zentrol device settings.",
+        "data": {
+          "device_name": "Device Name",
+          "entity_id": "HA Entity ID",
+          "host": "Host / IP Address",
+          "port": "Port"
+        }
+      }
+    }
+  },
+  "services": {
+    "send_command": {
+      "name": "Send Command",
+      "description": "Send a universal command to a Zentrol device.",
+      "fields": {
+        "entity_id": {
+          "name": "Entity",
+          "description": "The Zentrol remote entity."
+        },
+        "command": {
+          "name": "Command",
+          "description": "The command to send."
+        }
+      }
+    },
+    "launch_app": {
+      "name": "Launch App",
+      "description": "Launch an application on a Zentrol device.",
+      "fields": {
+        "entity_id": {
+          "name": "Entity",
+          "description": "The Zentrol remote entity."
+        },
+        "app_id": {
+          "name": "Application ID",
+          "description": "The application identifier to launch."
+        }
+      }
+    },
+    "custom_action": {
+      "name": "Custom Action",
+      "description": "Execute a custom action on a Zentrol device.",
+      "fields": {
+        "entity_id": {
+          "name": "Entity",
+          "description": "The Zentrol remote entity."
+        },
+        "action": {
+          "name": "Action",
+          "description": "The action to execute."
+        },
+        "action_data": {
+          "name": "Action Data",
+          "description": "Optional additional data."
+        }
+      }
+    }
+  }
+}
